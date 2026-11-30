@@ -12,3 +12,4 @@ Bot trading BTC race 4h: 5-layer Apex-Ultra V8 — anti-chop, trend + pure-LP, s
 
 ## Hasil grade-local
 
+- Commit `73281190`: net PnL **+$12,561961**, 23 trades, win rate 9,09%, max DD 0,76%, 0 rejected, fee $2,113455 (2x fees tetap +$10,444500); guardrails met; L1 regrade reproduced byte for byte; action_log `b0793914…`.
